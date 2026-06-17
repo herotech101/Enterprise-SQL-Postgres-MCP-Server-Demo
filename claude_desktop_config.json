@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "enterprise-sql-filesystem": {
+      "command": "dotnet",
+      "args": [
+        "F:\\erp\\hero\\hero\\developer_packages\\6_Enterprise_AI_Toolkit\\EnterpriseMcpServer\\bin\\Release\\net8.0\\EnterpriseMcpServer.dll"
+      ],
+      "env": {
+        // Optional environment variables go here
+      }
+    }
+  }
+}
